@@ -1,7 +1,7 @@
 # Immovent Hausverwaltung – Website (Astro)
 
 ## Kontakt (aus Design)
-- Immovent Hausverwaltung GmbH, Schützenstr. 21, 96047 Bamberg
+- Immovent Hausverwaltung GmbH, Laubanger 19b, 96052 Bamberg
 - 0151 74530871 · info@immovent-hv.de · Kundenportal: https://portal.immovent-hv.de/app/login
 
 ## Projekt
