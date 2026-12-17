@@ -4,17 +4,17 @@ export const site = {
   phoneHref: 'tel:+4915174530871',
   email: 'info@immovent-hv.de',
   legalName: 'Immovent Hausverwaltung GmbH',
-  street: 'Schützenstr. 21',
-  city: '96047 Bamberg',
-  postalCode: '96047',
+  street: 'Laubanger 19b',
+  city: '96052 Bamberg',
+  postalCode: '96052',
   locality: 'Bamberg',
   // Für strukturierte Daten (LocalBusiness); gleiche Zeiten wie im Header von /angebot
   openingHours: [
     { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '09:00', closes: '15:00' },
     { days: ['Friday'], opens: '09:00', closes: '13:00' },
   ],
-  // Koordinaten Schützenstr. 21 (OpenStreetMap) für LocalBusiness-geo
-  geo: { latitude: 49.88871, longitude: 10.8957 },
+  // Koordinaten Laubanger 19b (OpenStreetMap) für LocalBusiness-geo
+  geo: { latitude: 49.91121, longitude: 10.87238 },
   // Google-Unternehmensprofil: Profil-Link (Teilen), Bewertungslink, Maps-URL per CID für sameAs/hasMap
   googleProfile: 'https://share.google/pqA5S1i2O30b6MNCE',
   googleReview: 'https://g.page/r/CTHQ2dV_dOKdEBM/review',
