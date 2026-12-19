@@ -4,9 +4,9 @@ export const site = {
   phoneHref: 'tel:+4915174530871',
   email: 'info@immovent-hv.de',
   legalName: 'Immovent Hausverwaltung GmbH',
-  street: 'Schützenstr. 21',
-  city: '96047 Bamberg',
-  postalCode: '96047',
+  street: 'Laubanger 19b',
+  city: '96052 Bamberg',
+  postalCode: '96052',
   locality: 'Bamberg',
   // Für strukturierte Daten (LocalBusiness); gleiche Zeiten wie im Header von /angebot
   openingHours: [
